@@ -21,8 +21,8 @@ jobs:
       fail-fast: false
       matrix:
         task:
-          - { name: "ESLint", script: "npm run lint" }
-          - { name: "Prettier Check", script: "npx prettier --check ." }
+          - { name: "Biome Lint", script: "npm run lint" }
+          - { name: "Biome Format Check", script: "npm run format:check" }
           - { name: "Tests", script: "npm run test" }
           - { name: "TypeCheck", script: "npm run typeCheck" }
           - { name: "Audit", script: "npm audit --audit-level=high" }

@@ -1,4 +1,4 @@
 import { sayHelloTo } from "./sayHelloTo";
 
-// eslint-disable-next-line no-console
+// biome-ignore lint/suspicious/noConsole: example log
 console.log(sayHelloTo("test2"));
