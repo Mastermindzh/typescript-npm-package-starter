@@ -1,6 +1,6 @@
 {
   "name": "typescript-npm-package-starter",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Typescript NPM Package Starter",
   "keywords": [
     "typescript",
@@ -44,14 +44,14 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.12",
-    "@types/jest": "^29.5.14",
-    "@types/node": "^22.14.1",
-    "ansi-regex": ">=6.1.0",
+    "@biomejs/biome": "^2.5.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.9.3",
+    "ansi-regex": ">=6.2.2",
     "husky": "^9.1.7",
-    "jest": "^29.7.0",
-    "lint-staged": "^15.5.1",
-    "ts-jest": "^29.3.2",
-    "typescript": "^5.8.3"
+    "jest": "^30.4.2",
+    "lint-staged": "^17.0.7",
+    "ts-jest": "^29.4.11",
+    "typescript": "^6.0.3"
   }
 }
